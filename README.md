@@ -99,6 +99,12 @@ cp .stacker/docker-compose.yml .
 docker compose up -d --build
 ```
 
+
+### Option 3: Deploy to production from previews
+
+Create a PR first
+
+
 ### First Run Checklist
 
 1. **Open the admin dashboard**
