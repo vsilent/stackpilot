@@ -336,5 +336,5 @@ stackpilot/
 ---
 
 ## License
-
 MIT
+
